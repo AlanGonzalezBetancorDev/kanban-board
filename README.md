@@ -6,7 +6,7 @@ Permite crear y gestionar listas y tareas, mover elementos mediante drag and dro
 
 ## Demo
 
-https://TU_USUARIO.github.io/kanban-board/
+https://alangonzalezbetancordev.github.io/kanban-board/
 
 ## Repositorio
 
