@@ -51,8 +51,6 @@ La interfaz interactúa con el dominio y posteriormente vuelve a renderizar el e
 
 ## Ejecución en local
 
-### Opción 1: VS Code + Live Server
-
 1. Abrir la carpeta del proyecto en VS Code
 2. Click derecho en `index.html`
 3. Seleccionar "Open with Live Server"
